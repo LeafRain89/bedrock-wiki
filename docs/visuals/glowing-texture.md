@@ -96,6 +96,6 @@ We need to modify the `RP/entity/my_entity.entity.json` file of the mob we want 
 
 ## Testing
 
-Now, load up Minecraft and open a word with this resource pack enabled. Set the time to _midnight_ or find a nearby cave and test it out. The entity should glow as expected.
+Now, load up Minecraft and open a world with this resource pack enabled. Set the time to _midnight_ or find a nearby cave and test it out. The entity should glow as expected.
 
 ![](result.png)
